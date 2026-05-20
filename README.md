@@ -25,3 +25,5 @@ The purpose of this project is to:
 1. Clone the repository:
 ```
 git clone https://github.com/kamini-bhatia/pandas-folder.git
+```
+
